@@ -1,0 +1,12 @@
+[project]
+name = "session-memory-diff-github-action"
+version = "0.1.0"
+description = "Compress agent session logs into reusable memories, then show exactly what context would be injected next time. Packaged as a github action so users can adopt it quickly."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+session-memory-diff-github-action = "session_memory_diff_github_action.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

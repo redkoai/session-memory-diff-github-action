@@ -1,0 +1,7 @@
+name: Session Memory Diff GitHub Action
+description: Compress agent session logs into reusable memories, then show exactly what context would be injected next time. Packaged
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: python ${{ github.action_path }}/src/session_memory_diff_github_action/cli.py --input ${{ github.action_path }}/examples/sample_input.json

@@ -1,0 +1,16 @@
+{
+  "comparable_repos": [],
+  "launch_angle": "show a pull request where the action catches a real regression",
+  "one_day_mvp": "Transcript importer, summary layers, retrieval preview, and regression fixtures.; action.yml, sample workflow, failing and passing fixture repos.",
+  "opportunity_score": 66.9,
+  "parent_idea": "Session Memory Diff",
+  "promise": "Compress agent session logs into reusable memories, then show exactly what context would be injected next time. Packaged as a github action so users can adopt it quickly.",
+  "publish_gate": "must work in a fresh public test repo",
+  "rank": 10,
+  "repo_shape": "GitHub Action",
+  "slug": "session-memory-diff-github-action",
+  "theme": "Agent memory and token-cost optimization",
+  "title": "Session Memory Diff GitHub Action",
+  "validation_query": "agent context optimizer",
+  "why_now": "Persistent context is valuable only when users can inspect and trust what gets carried forward."
+}
